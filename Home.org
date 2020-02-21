@@ -12,3 +12,4 @@ Welcome to the distribution-transaction wiki!
    
    3、如果其他服务器可以连接上，那么将数据再一次进行对锁的请求，已经获取的锁请求后依然会获取，不会消失。
    
+https://www.processon.com/view/link/5e4e515ce4b093fce2dc1f05这个是该锁服务的大概图。
